@@ -1,0 +1,13 @@
+/* TEAM */
+Developer: Niloy Paul
+Site: https://dev-nkp.github.io/
+Contact: niloykanti.paul2017@gmail.com
+Location: Bangladesh
+
+/* SITE */
+Name: FinTrack
+URL: https://getfintrack.pages.dev/
+Last update: 2026-12-05
+Standards: HTML5, CSS3, JSON-LD, WCAG 2.1 AA (target)
+Components: Plain HTML, CSS and JavaScript. Hosted on Cloudflare Pages.
+Source: https://github.com/DEV-NKP/FinTrack-App
