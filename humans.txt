@@ -1,5 +1,5 @@
 /* TEAM */
-Developer: Niloy Paul
+Developer: Niloy Kanti Paul
 Site: https://dev-nkp.github.io/
 Contact: niloykanti.paul2017@gmail.com
 Location: Bangladesh

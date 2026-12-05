@@ -6,7 +6,7 @@ OUT = os.path.join(os.path.dirname(__file__), '..')
 # ---------------------------------------------------------------- site config
 DOMAIN = 'https://getfintrack.pages.dev'
 EMAIL = 'niloykanti.paul2017@gmail.com'
-NAME = 'Niloy Paul'
+NAME = 'Niloy Kanti Paul'
 DEV_URL = 'https://dev-nkp.github.io/'
 GITHUB_PROFILE = 'https://github.com/DEV-NKP'
 REPO_APP = 'https://github.com/DEV-NKP/FinTrack-App'
@@ -104,9 +104,9 @@ META = {
    short='Fix common problems or contact the developer.', type='ContactPage',
    kw='FinTrack support, FinTrack help, contact FinTrack, report a bug'),
  'about.html': dict(name='About', title='About FinTrack: Privacy-First Personal Finance App',
-   desc='About FinTrack and why it keeps your money data in your own Google Sheet. Meet the principles behind the app and its developer, Niloy Paul.',
+   desc='About FinTrack and why it keeps your money data in your own Google Sheet. Meet the principles behind the app and its developer, Niloy Kanti Paul.',
    short='Why FinTrack exists and who builds it.', type='AboutPage',
-   kw='about FinTrack, Niloy Paul, privacy first finance app developer'),
+   kw='about FinTrack, Niloy Kanti Paul, privacy first finance app developer'),
  'privacy.html': dict(name='Privacy policy', title='FinTrack Privacy Policy: We Never Collect Your Data',
    desc='FinTrack privacy policy: we do not collect or store your financial data. It stays in your own Google Sheet. Includes the Google API Limited Use disclosure.',
    short='We do not collect, sell or share your data.', type='WebPage', kw='FinTrack privacy policy, finance app privacy'),
@@ -298,7 +298,7 @@ FAQ = [
  ('Can I track loans, DPS and FDR?', 'Yes. FinTrack tracks loan EMIs and outstanding balances, plus DPS, FDR and Sanchayapatra with maturity dates and expected returns, and combines them into your net worth.'),
  ('Can I export my data?', 'Yes. Your Sheet can be downloaded from Google Drive as Excel or PDF, and the app can export your transactions as a CSV file.'),
  ('Does FinTrack sell my data or show ads?', 'No. FinTrack has no ads, does not sell data and has no servers that receive your financial data.'),
- ('Who makes FinTrack and how do I report a bug?', 'FinTrack is designed and developed by Niloy Paul. Email niloykanti.paul2017@gmail.com or open an issue on the GitHub repository to report a bug or suggest a feature.'),
+ ('Who makes FinTrack and how do I report a bug?', 'FinTrack is designed and developed by Niloy Kanti Paul. Email niloykanti.paul2017@gmail.com or open an issue on the GitHub repository to report a bug or suggest a feature.'),
  ('Is this financial advice?', 'No. FinTrack is a tracking and planning tool. Interest and tax figures are estimates and your bank statement is the final word.'),
 ]
 

@@ -2,7 +2,7 @@
 
 > FinTrack is a free, privacy-first personal finance app for Android. It works as an expense tracker, budget planner, bill reminder and net worth tracker, and saves all data in a Google Sheet in the user's own Google Drive. No ads, no tracking, no FinTrack servers, works offline. The app source code is open on GitHub.
 
-Status: Google Play listing coming soon. Developer: Niloy Paul (https://dev-nkp.github.io/). Contact: niloykanti.paul2017@gmail.com. Source code: https://github.com/DEV-NKP/FinTrack-App
+Status: Google Play listing coming soon. Developer: Niloy Kanti Paul (https://dev-nkp.github.io/). Contact: niloykanti.paul2017@gmail.com. Source code: https://github.com/DEV-NKP/FinTrack-App
 
 ## Core pages
 - [Home](https://getfintrack.pages.dev/): FinTrack is a free, private expense tracker and budget planner for Android. Track spending, bills, goals and net worth in your own Google Sheet. No ads.
@@ -14,7 +14,7 @@ Status: Google Play listing coming soon. Developer: Niloy Paul (https://dev-nkp.
 
 ## Support and legal
 - [Support](https://getfintrack.pages.dev/support): Get help with FinTrack. Fix sign-in, sync and notification problems, contact the developer by email and learn how to report a bug or suggest a feature.
-- [About](https://getfintrack.pages.dev/about): About FinTrack and why it keeps your money data in your own Google Sheet. Meet the principles behind the app and its developer, Niloy Paul.
+- [About](https://getfintrack.pages.dev/about): About FinTrack and why it keeps your money data in your own Google Sheet. Meet the principles behind the app and its developer, Niloy Kanti Paul.
 - [Privacy policy](https://getfintrack.pages.dev/privacy): FinTrack privacy policy: we do not collect or store your financial data. It stays in your own Google Sheet. Includes the Google API Limited Use disclosure.
 - [Terms of service](https://getfintrack.pages.dev/terms): Read the FinTrack terms of service: what the app is, your responsibilities, acceptable use, availability, liability and governing law.
 - [Delete your data](https://getfintrack.pages.dev/delete-data): How to delete your FinTrack data: wipe the app from your phone, revoke Google access, delete your Google Sheet or uninstall. FinTrack keeps no server copy.

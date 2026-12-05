@@ -13,7 +13,7 @@ This repository contains the source of the **[FinTrack website](https://getfintr
 - Website: <https://getfintrack.pages.dev/>
 - Android app source code: <https://github.com/DEV-NKP/FinTrack-App>
 - Contact: <niloykanti.paul2017@gmail.com>
-- Developer: [Niloy Paul](https://dev-nkp.github.io/)
+- Developer: [Niloy Kanti Paul](https://dev-nkp.github.io/)
 
 ## Table of contents
 
@@ -173,7 +173,7 @@ Found a typo, broken link or accessibility problem? Open an issue or a pull requ
 
 Questions, feedback or security reports: <niloykanti.paul2017@gmail.com>
 
-Built and maintained by [Niloy Paul](https://dev-nkp.github.io/).
+Built and maintained by [Niloy Kanti Paul](https://dev-nkp.github.io/).
 
 ---
 
