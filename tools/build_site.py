@@ -20,9 +20,9 @@ LASTMOD = '2026-12-05'
 # Search-console / webmaster verification tags. Replace each placeholder with the
 # code from the matching console (see CONFIG.md), or run tools/set_verification.py.
 VERIFY = {
-    'google-site-verification': 'REPLACE_WITH_GOOGLE_VERIFICATION_CODE',
-    'msvalidate.01': 'REPLACE_WITH_BING_VERIFICATION_CODE',
-    'yandex-verification': 'REPLACE_WITH_YANDEX_VERIFICATION_CODE',
+    'google-site-verification': 'Lzzf7jy0V09bRgZJWnvtfy4ZmzFf_erhf3b1MSONBjU',
+    'msvalidate.01': '227BF01D2BC9D42FED6873CDF5378DE3',
+    'yandex-verification': '7245b3d5e1b864f5',
     'baidu-site-verification': 'REPLACE_WITH_BAIDU_VERIFICATION_CODE',
     'naver-site-verification': 'REPLACE_WITH_NAVER_VERIFICATION_CODE',
     'p:domain_verify': 'REPLACE_WITH_PINTEREST_VERIFICATION_CODE',
