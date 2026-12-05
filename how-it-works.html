@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How it works - FinTrack</title><meta name="description" content="How FinTrack uses your own Google Sheet as its only database, and what happens when you sign in, add entries and go offline.">
+<link rel="canonical" href="https://YOUR-DOMAIN.com/how-it-works.html">
+<meta property="og:type" content="website"><meta property="og:title" content="How it works - FinTrack"><meta property="og:description" content="How FinTrack uses your own Google Sheet as its only database, and what happens when you sign in, add entries and go offline."><meta property="og:image" content="https://YOUR-DOMAIN.com/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#070B14">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="stylesheet" href="css/style.css"><script src="js/main.js"></script>
+</head><body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="container nav">
+<a class="brand" href="index.html" aria-label="FinTrack home"><img src="assets/logo-icon.svg" alt="" width="38" height="38">FinTrack</a>
+<nav aria-label="Main"><ul id="nav-list"><li><a href="index.html">Home</a></li><li><a href="features.html">Features</a></li><li><a href="how-it-works.html" aria-current="page">How it works</a></li><li><a href="security.html">Security</a></li><li><a href="faq.html">FAQ</a></li><li><a href="support.html">Support</a></li></ul></nav>
+<div class="nav-actions"><button class="icon-btn" id="theme-toggle" aria-label="Switch between dark and light theme" aria-pressed="false"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10z"/></svg></button>
+<a class="btn" href="index.html#get">Get the app</a><button class="icon-btn menu-btn" id="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav-list"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button></div>
+</div></header>
+<main id="main">
+<div class="page-head"><div class="container"><span class="eyebrow">How it works</span><h1>Your phone talks straight to your Google Sheet</h1><p class="lead">No FinTrack server sits in the middle. That is why your data stays private.</p></div></div>
+<section><div class="container"><div class="steps"><div class="step"><div><h3>1. Sign in with Google</h3><p>You approve access once. FinTrack first looks for a FinTrack Sheet you already have in your Drive, including after you are signed out. Only if none exists does it offer to create a fresh one from the template.</p></div></div>
+<div class="step"><div><h3>2. Quick setup</h3><p>Choose Simple, Standard or Advanced mode, enter your balances and optionally your salary.</p></div></div>
+<div class="step"><div><h3>3. Record your money</h3><p>Entries are saved on your phone instantly and written to the Sheet. Offline? They wait safely and sync later.</p></div></div>
+<div class="step"><div><h3>4. See the whole picture</h3><p>Home, calendar, budgets, reports and alerts are all calculated on your phone from your Sheet.</p></div></div>
+<div class="step"><div><h3>5. Open your Sheet anytime</h3><p>Everything is also visible in Google Sheets. Edit there if you like and the app picks it up. If both change the same entry, you choose which version to keep.</p></div></div></div></div></section>
+<section class="alt"><div class="container"><h2 class="center">The path your data takes</h2>
+<svg viewBox="0 0 900 220" role="img" aria-label="Diagram: your phone talks directly to Google Drive. There is no FinTrack server." style="width:100%;margin-top:30px"><defs><marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#FF7A2F"/></marker></defs>
+<rect x="40" y="50" width="240" height="120" rx="20" fill="var(--surface)" stroke="var(--border)"/><text x="160" y="105" text-anchor="middle" fill="var(--text)" font-size="22" font-weight="700">Your phone</text><text x="160" y="135" text-anchor="middle" fill="var(--muted)" font-size="15">FinTrack app</text>
+<rect x="620" y="50" width="240" height="120" rx="20" fill="var(--surface)" stroke="var(--border)"/><text x="740" y="105" text-anchor="middle" fill="var(--text)" font-size="22" font-weight="700">Your Google Drive</text><text x="740" y="135" text-anchor="middle" fill="var(--muted)" font-size="15">Your Sheet</text>
+<line x1="290" y1="110" x2="608" y2="110" stroke="#FF7A2F" stroke-width="4" marker-end="url(#ar)"/><text x="450" y="92" text-anchor="middle" fill="var(--muted)" font-size="15">direct, encrypted connection</text>
+<rect x="355" y="150" width="190" height="44" rx="12" fill="none" stroke="var(--border)" stroke-dasharray="6 6"/><text x="450" y="178" text-anchor="middle" fill="var(--muted)" font-size="14">No FinTrack server</text></svg></div></section>
+<section><div class="container doc"><h2>What is in the Sheet</h2><p>FinTrack uses a ready-made template with these tabs:</p><ul><li><strong>Dashboard, Summary, Budget</strong> - calculated views of your money.</li><li><strong>Transactions</strong> - every entry you record.</li><li><strong>Accounts</strong> - balances and reconciliation.</li><li><strong>Investments, Loans, Goals</strong> - what you own, owe and plan.</li><li><strong>Recurring</strong> - bills, income and periodic costs.</li><li><strong>Settings</strong> - accounts, categories, payment methods and rules.</li></ul>
+<div class="callout"><strong>Tip:</strong> Please edit entries in the app or in the normal cells of the Sheet. Cells with formulas are protected by convention so everything stays correct.</div></div></section></main>
+<footer class="site"><div class="container"><div class="fgrid">
+<div><a class="brand" href="index.html"><img src="assets/logo-icon.svg" alt="" width="38" height="38">FinTrack</a><p style="color:var(--muted);max-width:34ch">Your money. Your Google Sheet. A private personal finance app for everyone.</p></div>
+<div><h4>Product</h4><ul><li><a href="features.html">Features</a></li><li><a href="how-it-works.html">How it works</a></li><li><a href="security.html">Security</a></li><li><a href="faq.html">FAQ</a></li></ul></div>
+<div><h4>Company</h4><ul><li><a href="about.html">About</a></li><li><a href="support.html">Support</a></li><li><a href="mailto:support@YOUR-DOMAIN.com">Contact</a></li></ul></div>
+<div><h4>Legal</h4><ul><li><a href="privacy.html">Privacy policy</a></li><li><a href="terms.html">Terms of service</a></li><li><a href="delete-data.html">Delete your data</a></li></ul></div>
+</div><div class="legal"><p>&copy; <span id="year">2026</span> FinTrack. All rights reserved.</p>
+<p>FinTrack's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy#additional_requirements_for_specific_api_scopes">Google API Services User Data Policy</a>, including the Limited Use requirements. FinTrack is not affiliated with or endorsed by Google. Google Sheets, Google Drive and Google Play are trademarks of Google LLC.</p></div></div></footer>
+</body></html>
